@@ -1,0 +1,6 @@
+{
+  "name": "Mon Budget & Épargne — Inès",
+  "description": "Application interactive de gestion de budget personnel et suivi d'épargne avec palette pastel, simulateur Septembre 2026 / Budget Type, calculs temps réel, export Excel (.xlsx) fidèle et modèle Notion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
